@@ -1,0 +1,7 @@
+{ "id": "qz-rekenen-g4-splitsen", "groep": 4, "vak": "Rekenen-wiskunde", "items": [
+  { "id": "it1", "type": "mc", "stem": "Welke splitsing maakt 10?", "options": ["6 + 5","8 + 2","3 + 9","1 + 0"], "answerKey": [1], "rationale": "8+2=10." },
+  { "id": "it2", "type": "mc", "stem": "Kies een juiste splitsing van 14.", "options": ["10 + 3","8 + 6","5 + 10"], "answerKey": [1], "rationale": "8+6=14." },
+  { "id": "it3", "type": "numeric", "stem": "Vul aan: 7 + __ = 10", "answerKey": [3], "rationale": "7+3=10." },
+  { "id": "it4", "type": "mc", "stem": "Welke split helpt om 9 + 7 snel te rekenen?", "options": ["9 = 4 + 5","7 = 1 + 6","9 = 9 + 0"], "answerKey": [1], "rationale": "Maak tien: 9 + 1 + 6." },
+  { "id": "it5", "type": "constructed", "stem": "Noem twee verschillende splits van 12.", "placeholder": "Bijvoorbeeld: w + x, y + z", "acceptedAnswers": ["5+7", "7+5", "3+9", "9+3", "4+8", "8+4", "6+6", "1+11", "11+1", "2+10", "10+2"], "rubric": "Bevat twee correcte paren die optellen tot 12." }
+]}

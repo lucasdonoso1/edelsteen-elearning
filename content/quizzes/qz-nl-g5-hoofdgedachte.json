@@ -1,0 +1,4 @@
+{ "id": "qz-nl-g5-hoofdgedachte", "groep": 5, "vak": "Nederlands", "items": [
+  { "id": "it1", "type": "constructed", "stem": "Lees de alinea en noteer de hoofdgedachte in 1 zin.", "rubric": "Zin vat essentie samen zonder details." },
+  { "id": "it2", "type": "mc", "stem": "Wat hoort NIET bij de hoofdgedachte?", "options": ["Een detail","De centrale boodschap","Belangrijkste punt","Kern"], "answerKey": [0], "rationale": "Details horen niet bij de hoofdgedachte." }
+]}

@@ -1,0 +1,5 @@
+{ "id": "qz-rekenen-g4-over-tien", "groep": 4, "vak": "Rekenen-wiskunde", "items": [
+  { "id": "it1", "type": "mc", "stem": "18 + 7 = ? (gebruik maak‑10)", "options": ["24","25","26","27"], "answerKey": [1], "rationale": "18+2=20; +5=25." },
+  { "id": "it2", "type": "mc", "stem": "27 + 9 = ?", "options": ["35","36","37","38"], "answerKey": [1], "rationale": "27+3=30; +6=36." },
+  { "id": "it3", "type": "numeric", "stem": "32 − 9 = __", "answerKey": [23], "rationale": "32−2=30; −7=23." }
+]}
