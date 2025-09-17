@@ -96,14 +96,56 @@ export default async function StudentHome(){
                 </div>
                 <div className="w-full bg-gray-200 rounded-full h-2">
                   <div 
-                    className={`bg-${module.color}-500 h-2 rounded-full transition-all`}
+                    className={`h-2 rounded-full transition-all ${
+                      module.color === 'blue' ? 'bg-blue-500' :
+                      module.color === 'purple' ? 'bg-purple-500' :
+                      module.color === 'orange' ? 'bg-orange-500' :
+                      module.color === 'pink' ? 'bg-pink-500' :
+                      module.color === 'green' ? 'bg-green-500' :
+                      module.color === 'indigo' ? 'bg-indigo-500' :
+                      module.color === 'teal' ? 'bg-teal-500' :
+                      module.color === 'rose' ? 'bg-rose-500' :
+                      module.color === 'emerald' ? 'bg-emerald-500' :
+                      module.color === 'cyan' ? 'bg-cyan-500' :
+                      module.color === 'amber' ? 'bg-amber-500' :
+                      module.color === 'violet' ? 'bg-violet-500' :
+                      module.color === 'lime' ? 'bg-lime-500' :
+                      module.color === 'sky' ? 'bg-sky-500' :
+                      module.color === 'yellow' ? 'bg-yellow-500' :
+                      module.color === 'fuchsia' ? 'bg-fuchsia-500' :
+                      module.color === 'red' ? 'bg-red-500' :
+                      module.color === 'slate' ? 'bg-slate-500' :
+                      module.color === 'stone' ? 'bg-stone-500' :
+                      'bg-neutral-500'
+                    }`}
                     style={{width: `${moduleProgress}%`}}
                   ></div>
                 </div>
               </div>
               <a 
                 href={`/student/module/${module.id}`}
-                className={`inline-block bg-${module.color}-500 text-white px-4 py-2 rounded-lg hover:bg-${module.color}-600`}
+                className={`inline-block px-4 py-2 rounded-lg text-white font-medium transition-colors ${
+                  module.color === 'blue' ? 'bg-blue-500 hover:bg-blue-600' :
+                  module.color === 'purple' ? 'bg-purple-500 hover:bg-purple-600' :
+                  module.color === 'orange' ? 'bg-orange-500 hover:bg-orange-600' :
+                  module.color === 'pink' ? 'bg-pink-500 hover:bg-pink-600' :
+                  module.color === 'green' ? 'bg-green-500 hover:bg-green-600' :
+                  module.color === 'indigo' ? 'bg-indigo-500 hover:bg-indigo-600' :
+                  module.color === 'teal' ? 'bg-teal-500 hover:bg-teal-600' :
+                  module.color === 'rose' ? 'bg-rose-500 hover:bg-rose-600' :
+                  module.color === 'emerald' ? 'bg-emerald-500 hover:bg-emerald-600' :
+                  module.color === 'cyan' ? 'bg-cyan-500 hover:bg-cyan-600' :
+                  module.color === 'amber' ? 'bg-amber-500 hover:bg-amber-600' :
+                  module.color === 'violet' ? 'bg-violet-500 hover:bg-violet-600' :
+                  module.color === 'lime' ? 'bg-lime-500 hover:bg-lime-600' :
+                  module.color === 'sky' ? 'bg-sky-500 hover:bg-sky-600' :
+                  module.color === 'yellow' ? 'bg-yellow-500 hover:bg-yellow-600' :
+                  module.color === 'fuchsia' ? 'bg-fuchsia-500 hover:bg-fuchsia-600' :
+                  module.color === 'red' ? 'bg-red-500 hover:bg-red-600' :
+                  module.color === 'slate' ? 'bg-slate-500 hover:bg-slate-600' :
+                  module.color === 'stone' ? 'bg-stone-500 hover:bg-stone-600' :
+                  'bg-neutral-500 hover:bg-neutral-600'
+                }`}
               >
                 Ga naar lessen
               </a>
